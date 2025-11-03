@@ -1,0 +1,86 @@
+
+.hanoi-page {
+  padding: 2rem;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.hanoi-controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.hanoi-controls label {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.buttons button {
+  margin-right: 0.5rem;
+  padding: 0.5rem 0.8rem;
+}
+
+.pegs-row {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-end;
+  min-height: 300px;
+}
+
+.peg-col {
+  width: 200px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.peg-stick {
+  width: 8px;
+  height: 220px;
+  background: #3a3a3a;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  z-index: 0;
+}
+
+.disk-stack {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.disk {
+  height: 28px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.disk.size-1 { width: 40px; background: #ff7b7b; }
+.disk.size-2 { width: 70px; background: #ffa94d; }
+.disk.size-3 { width: 100px; background: #ffd43b; }
+.disk.size-4 { width: 130px; background: #90ee90; }
+.disk.size-5 { width: 160px; background: #7ec8ff; }
+.disk.size-6 { width: 190px; background: #b197fc; }
+.disk.size-7 { width: 210px; background: #f78fb3; }
+.disk.size-8 { width: 230px; background: #b2f7ef; color: #222; }
+.disk.size-9 { width: 250px; background: #ffd8a8; color: #222; }
+.disk.size-10 { width: 270px; background: #9be7ff; color: #222; }
+
+.peg-label {
+  margin-top: 260px;
+  text-align: center;
+}
